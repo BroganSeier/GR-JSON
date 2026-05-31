@@ -1,0 +1,168 @@
+{
+  "muscleGroups": {
+    "chest": {
+      "imageName": "chest",
+      "exercises": [
+      {
+        "id": "barbell-bench-press",
+        "name": "Barbell Bench Press",
+        "imageName": "barbell-bench-press",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "strength",
+        "experienceLevel": "beginner",
+        "tags": ["Compound", "Barbell", "Flat Bench"],
+        "description": "A compound chest press performed with a barbell while lying on a flat bench.",
+        "setup": "Lie flat on the bench with your eyes under the bar, feet planted, and hands slightly wider than shoulder-width.",
+        "instructions": "Unrack the bar, lower it under control to your lower chest, then press it back up until your arms are extended.",
+        "formCues": [
+          "Keep your shoulder blades pulled back",
+          "Keep your feet planted",
+          "Control the bar on the way down",
+          "Do not bounce the bar off your chest"
+        ],
+        "repRange": "6-10",
+        "equipment": ["Barbell", "Flat Bench"]
+      },
+      {
+        "id": "incline-barbell-bench-press",
+        "name": "Incline Barbell Bench Press",
+        "imageName": "incline-barbell-bench-press",
+        "category": "chest",
+        "primaryMuscles": ["Upper Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "strength",
+        "experienceLevel": "beginner",
+        "tags": ["Compound", "Barbell", "Upper Chest"],
+        "description": "A compound chest press performed with a barbell on an incline bench to emphasize the upper chest.",
+        "setup": "Set the bench to a 30 to 45 degree incline, lie back with your eyes under the bar, feet planted on the floor, and hands slightly wider than shoulder-width.",
+        "instructions": "Unrack the bar, lower it under control to your upper chest, then press it back up until your arms are extended.",
+        "formCues": [
+          "Keep your shoulder blades pulled back and down",
+          "Keep your feet planted and glutes on the bench",
+          "Control the bar on the way down to your upper chest",
+          "Do not bounce the bar off your chest",
+          "Avoid setting the incline too steep, which shifts work away from the chest"
+        ],
+        "repRange": "6-10",
+        "equipment": ["Barbell", "Incline Bench"]
+      },
+      {
+        "id": "decline-barbell-bench-press",
+        "name": "Decline Barbell Bench Press",
+        "imageName": "decline-barbell-bench-press",
+        "category": "chest",
+        "primaryMuscles": ["Lower Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "strength",
+        "experienceLevel": "intermediate",
+        "tags": ["Compound", "Barbell", "Lower Chest"],
+        "description": "A compound chest press performed with a barbell on a decline bench to emphasize the lower chest.",
+        "setup": "Set the bench to a slight decline, secure your legs in the foot pads, lie back with your eyes under the bar, and grip the bar slightly wider than shoulder-width.",
+        "instructions": "Unrack the bar, lower it under control to your lower chest, then press it back up until your arms are extended.",
+        "formCues": [
+          "Keep your shoulder blades pulled back and down",
+          "Keep your legs secured and your body stable on the bench",
+          "Control the bar on the way down to your lower chest",
+          "Do not bounce the bar off your chest",
+          "Avoid flaring your elbows too wide"
+        ],
+        "repRange": "6-10",
+        "equipment": ["Barbell", "Decline Bench"]
+      },
+      {
+        "id": "dumbbell-bench-press",
+        "name": "Dumbbell Bench Press",
+        "imageName": "dumbbell-bench-press",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "strength",
+        "experienceLevel": "beginner",
+        "tags": ["Compound", "Dumbbells", "Home Gym Friendly", "Flat Bench"],
+        "description": "A compound chest press performed with dumbbells while lying on a flat bench, allowing each arm to move independently.",
+        "setup": "Lie flat on the bench with a dumbbell in each hand, feet planted, and the dumbbells held at chest level with your palms facing forward.",
+        "instructions": "Press the dumbbells up until your arms are extended, lower them under control to chest level, and repeat.",
+        "formCues": [
+          "Keep your shoulder blades pulled back",
+          "Keep your feet planted and glutes on the bench",
+          "Control the dumbbells on the way down",
+          "Do not let the dumbbells drift too far apart at the top",
+          "Keep your wrists stacked over your elbows"
+        ],
+        "repRange": "8-12",
+        "equipment": ["Dumbbells", "Flat Bench"]
+      },
+      {
+        "id": "incline-dumbbell-bench-press",
+        "name": "Incline Dumbbell Bench Press",
+        "imageName": "incline-dumbbell-bench-press",
+        "category": "chest",
+        "primaryMuscles": ["Upper Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "strength",
+        "experienceLevel": "beginner",
+        "tags": ["Compound", "Dumbbells", "Home Gym Friendly", "Upper Chest"],
+        "description": "A compound chest press performed with dumbbells on an incline bench to emphasize the upper chest.",
+        "setup": "Set the bench to a 30 to 45 degree incline, sit with a dumbbell in each hand, lie back, and hold the dumbbells at chest level with your palms facing forward.",
+        "instructions": "Press the dumbbells up until your arms are extended, lower them under control to upper chest level, and repeat.",
+        "formCues": [
+          "Keep your shoulder blades pulled back and down",
+          "Keep your feet planted and glutes on the bench",
+          "Control the dumbbells on the way down to your upper chest",
+          "Do not let the dumbbells drift too far apart at the top",
+          "Avoid setting the incline too steep, which shifts work away from the chest"
+        ],
+        "repRange": "8-12",
+        "equipment": ["Dumbbells", "Incline Bench"]
+      },
+      {
+        "id": "decline-dumbbell-bench-press",
+        "name": "Decline Dumbbell Bench Press",
+        "imageName": "decline-dumbbell-bench-press",
+        "category": "chest",
+        "primaryMuscles": ["Lower Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "strength",
+        "experienceLevel": "intermediate",
+        "tags": ["Compound", "Dumbbells", "Home Gym Friendly", "Lower Chest"],
+        "description": "A compound chest press performed with dumbbells on a decline bench to emphasize the lower chest.",
+        "setup": "Set the bench to a slight decline, secure your legs in the foot pads, lie back with a dumbbell in each hand, and hold them at chest level with your palms facing forward.",
+        "instructions": "Press the dumbbells up until your arms are extended, lower them under control to lower chest level, and repeat.",
+        "formCues": [
+          "Keep your shoulder blades pulled back and down",
+          "Keep your legs secured and your body stable on the bench",
+          "Control the dumbbells on the way down to your lower chest",
+          "Do not let the dumbbells drift too far apart at the top",
+          "Avoid flaring your elbows too wide"
+        ],
+        "repRange": "8-12",
+        "equipment": ["Dumbbells", "Decline Bench"]
+      }
+      ]
+    },
+    "back": {
+      "imageName": "back",
+      "exercises": []
+    },
+    "arms": {
+      "imageName": "arms",
+      "exercises": []
+    },
+    "legs": {
+      "imageName": "legs",
+      "exercises": []
+    },
+    "core": {
+      "imageName": "core",
+      "exercises": []
+    }
+  }
+}
