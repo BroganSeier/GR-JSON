@@ -1,4 +1,98 @@
 {
+  "modalityDefinitions": {
+    "strength": {
+      "name": "Strength",
+      "description": "Build maximal force with heavier loads and lower reps, usually 1 to 6 reps per set."
+    },
+    "hypertrophy": {
+      "name": "Hypertrophy",
+      "description": "Build muscle size with moderate weight and moderate reps, usually 6 to 15 reps per set."
+    },
+    "endurance": {
+      "name": "Muscular Endurance",
+      "description": "Improve how long muscles can work with lighter weight and higher reps, usually 15 or more reps per set."
+    },
+    "power": {
+      "name": "Power",
+      "description": "Develop explosive speed and force, often with fast bar speed or plyometric movements."
+    },
+    "mobility": {
+      "name": "Mobility",
+      "description": "Improve joint range of motion and controlled movement quality through dynamic drills and positions."
+    },
+    "stability": {
+      "name": "Stability",
+      "description": "Train balance, bracing, and control, often with core-focused or single-leg work."
+    },
+    "cardio": {
+      "name": "Cardio",
+      "description": "Raise heart rate and improve conditioning with sustained or interval-based aerobic work."
+    },
+    "pilates": {
+      "name": "Pilates",
+      "description": "Controlled, low-impact training focused on core strength, alignment, and breath, often on a mat or reformer."
+    },
+    "stretching": {
+      "name": "Stretching",
+      "description": "Improve flexibility and recovery with held stretches and lengthening-focused movements."
+    },
+    "general": {
+      "name": "General Fitness",
+      "description": "Mixed training for overall health and movement, not tied to one specific performance goal."
+    }
+  },
+  "movementTypeDefinitions": {
+    "push": {
+      "name": "Push",
+      "description": "Move weight away from your body. Includes horizontal presses like bench press and vertical presses like overhead press."
+    },
+    "pull": {
+      "name": "Pull",
+      "description": "Move weight toward your body. Includes rows, pull-ups, and pulldowns that train the back and biceps."
+    },
+    "hinge": {
+      "name": "Hinge",
+      "description": "Bend at the hips with a flat back. Includes deadlifts, Romanian deadlifts, and hip thrusts that target the posterior chain."
+    },
+    "squat": {
+      "name": "Squat",
+      "description": "Bend at the knees and hips together with an upright torso. Includes back squats, front squats, and goblet squats."
+    },
+    "lunge": {
+      "name": "Lunge",
+      "description": "Step into a split stance and lower your body. Includes walking lunges, reverse lunges, and split squats."
+    },
+    "carry": {
+      "name": "Carry",
+      "description": "Walk while holding weight. Includes farmer carries, suitcase carries, and overhead carries for grip, core, and conditioning."
+    },
+    "rotation": {
+      "name": "Rotation",
+      "description": "Rotate through the torso or hips under load or control. Includes cable chops, wood chops, and rotational throws."
+    },
+    "core": {
+      "name": "Core",
+      "description": "Train the midsection through bracing, flexion, or anti-movement. Includes planks, crunches, leg raises, and pallof presses."
+    },
+    "isolation": {
+      "name": "Isolation",
+      "description": "Focus on one joint and one muscle group with minimal help from other muscles. Includes curls, extensions, flies, and lateral raises."
+    }
+  },
+  "experienceLevelDefinitions": {
+    "beginner": {
+      "name": "Beginner",
+      "description": "Suitable for people new to training or an exercise. Simple setup, easy to learn form, and lower coordination demands."
+    },
+    "intermediate": {
+      "name": "Intermediate",
+      "description": "For trainees with solid basic form who can handle more setup, balance, or technique. Requires some training experience."
+    },
+    "advanced": {
+      "name": "Advanced",
+      "description": "For experienced lifters. Higher skill, stability, or loading demands and less room for form breakdown."
+    }
+  },
   "muscleGroups": {
     "chest": {
       "imageName": "chest",
@@ -82,7 +176,7 @@
         "primaryMuscles": ["Chest"],
         "secondaryMuscles": ["Triceps", "Front Delts"],
         "movementType": "push",
-        "modality": "strength",
+        "modality": "hypertrophy",
         "experienceLevel": "beginner",
         "tags": ["Compound", "Dumbbells", "Home Gym Friendly", "Flat Bench"],
         "description": "A compound chest press performed with dumbbells while lying on a flat bench, allowing each arm to move independently.",
@@ -106,7 +200,7 @@
         "primaryMuscles": ["Upper Chest"],
         "secondaryMuscles": ["Triceps", "Front Delts"],
         "movementType": "push",
-        "modality": "strength",
+        "modality": "hypertrophy",
         "experienceLevel": "beginner",
         "tags": ["Compound", "Dumbbells", "Home Gym Friendly", "Upper Chest"],
         "description": "A compound chest press performed with dumbbells on an incline bench to emphasize the upper chest.",
@@ -130,7 +224,7 @@
         "primaryMuscles": ["Lower Chest"],
         "secondaryMuscles": ["Triceps", "Front Delts"],
         "movementType": "push",
-        "modality": "strength",
+        "modality": "hypertrophy",
         "experienceLevel": "intermediate",
         "tags": ["Compound", "Dumbbells", "Home Gym Friendly", "Lower Chest"],
         "description": "A compound chest press performed with dumbbells on a decline bench to emphasize the lower chest.",
@@ -145,6 +239,286 @@
         ],
         "repRange": "8-12",
         "equipment": ["Dumbbells", "Decline Bench"]
+      },
+      {
+        "id": "flat-dumbbell-chest-fly",
+        "name": "Flat Dumbbell Chest Fly",
+        "imageName": "flat-dumbbell-chest-fly",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Front Delts"],
+        "movementType": "isolation",
+        "modality": "hypertrophy",
+        "experienceLevel": "beginner",
+        "tags": ["Isolation", "Dumbbells", "Home Gym Friendly", "Flat Bench"],
+        "description": "An isolation chest exercise performed with dumbbells on a flat bench, using a wide arcing motion to stretch and contract the chest.",
+        "setup": "Lie flat on the bench with a dumbbell in each hand, arms extended above your chest with a slight bend in your elbows and palms facing each other.",
+        "instructions": "Lower the dumbbells out to your sides in a wide arc until you feel a stretch in your chest, then squeeze your chest to bring the dumbbells back together above your chest.",
+        "formCues": [
+          "Keep a slight bend in your elbows throughout the movement",
+          "Lower the dumbbells with control; do not drop them below shoulder level",
+          "Keep your shoulder blades pulled back and your back flat on the bench",
+          "Squeeze your chest at the top without letting the dumbbells touch",
+          "Use a lighter weight than you would for pressing movements"
+        ],
+        "repRange": "10-15",
+        "equipment": ["Dumbbells", "Flat Bench"]
+      },
+      {
+        "id": "incline-dumbbell-chest-fly",
+        "name": "Incline Dumbbell Chest Fly",
+        "imageName": "incline-dumbbell-chest-fly",
+        "category": "chest",
+        "primaryMuscles": ["Upper Chest"],
+        "secondaryMuscles": ["Front Delts"],
+        "movementType": "isolation",
+        "modality": "hypertrophy",
+        "experienceLevel": "beginner",
+        "tags": ["Isolation", "Dumbbells", "Home Gym Friendly", "Upper Chest", "Incline Bench"],
+        "description": "An isolation chest exercise performed with dumbbells on an incline bench, using a wide arcing motion to emphasize the upper chest.",
+        "setup": "Set the bench to a 30 to 45 degree incline, lie back with a dumbbell in each hand, arms extended above your upper chest with a slight bend in your elbows and palms facing each other.",
+        "instructions": "Lower the dumbbells out to your sides in a wide arc until you feel a stretch in your upper chest, then squeeze your chest to bring the dumbbells back together above your upper chest.",
+        "formCues": [
+          "Keep a slight bend in your elbows throughout the movement",
+          "Lower the dumbbells with control; do not drop them below shoulder level",
+          "Keep your shoulder blades pulled back and your glutes on the bench",
+          "Squeeze your chest at the top without letting the dumbbells touch",
+          "Avoid setting the incline too steep, which shifts work away from the chest"
+        ],
+        "repRange": "10-15",
+        "equipment": ["Dumbbells", "Incline Bench"]
+      },
+      {
+        "id": "decline-dumbbell-chest-fly",
+        "name": "Decline Dumbbell Chest Fly",
+        "imageName": "decline-dumbbell-chest-fly",
+        "category": "chest",
+        "primaryMuscles": ["Lower Chest"],
+        "secondaryMuscles": ["Front Delts"],
+        "movementType": "isolation",
+        "modality": "hypertrophy",
+        "experienceLevel": "intermediate",
+        "tags": ["Isolation", "Dumbbells", "Home Gym Friendly", "Lower Chest", "Decline Bench"],
+        "description": "An isolation chest exercise performed with dumbbells on a decline bench, using a wide arcing motion to emphasize the lower chest.",
+        "setup": "Set the bench to a slight decline, secure your legs in the foot pads, lie back with a dumbbell in each hand, arms extended above your lower chest with a slight bend in your elbows and palms facing each other.",
+        "instructions": "Lower the dumbbells out to your sides in a wide arc until you feel a stretch in your lower chest, then squeeze your chest to bring the dumbbells back together above your lower chest.",
+        "formCues": [
+          "Keep a slight bend in your elbows throughout the movement",
+          "Lower the dumbbells with control; do not drop them below shoulder level",
+          "Keep your legs secured and your body stable on the bench",
+          "Squeeze your chest at the top without letting the dumbbells touch",
+          "Use a lighter weight than you would for pressing movements"
+        ],
+        "repRange": "10-15",
+        "equipment": ["Dumbbells", "Decline Bench"]
+      },
+      {
+        "id": "push-up",
+        "name": "Push-Up",
+        "imageName": "push-up",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts", "Core"],
+        "movementType": "push",
+        "modality": "hypertrophy",
+        "experienceLevel": "beginner",
+        "tags": ["Compound", "Bodyweight", "Home Gym Friendly", "No Equipment"],
+        "description": "A bodyweight chest exercise performed from a high plank position, lowering your chest toward the floor and pressing back up.",
+        "setup": "Start in a high plank with your hands slightly wider than shoulder-width, fingers forward, and your body in a straight line from head to heels.",
+        "instructions": "Lower your chest toward the floor by bending your elbows, then press through your hands to return to the starting position.",
+        "formCues": [
+          "Keep your core braced and your hips in line with your shoulders",
+          "Lower with control; do not let your lower back sag",
+          "Keep your elbows at roughly a 45-degree angle to your torso",
+          "Press all the way up without shrugging your shoulders",
+          "Modify on your knees if full push-ups are too difficult"
+        ],
+        "repRange": "8-20",
+        "equipment": []
+      },
+      {
+        "id": "cable-chest-fly",
+        "name": "Cable Chest Fly",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Front Delts"],
+        "movementType": "isolation",
+        "modality": "hypertrophy",
+        "experienceLevel": "beginner",
+        "tags": ["Isolation", "Cable", "Constant Tension"],
+        "description": "An isolation chest exercise using cables set at chest height, bringing the handles together in a wide arcing motion.",
+        "setup": "Set both cable pulleys to chest height, grab a handle in each hand, and step forward into a slight stagger stance with a soft bend in your elbows.",
+        "instructions": "Bring the handles together in front of your chest in a controlled arc, squeeze at the center, then return with control to the stretched position.",
+        "formCues": [
+          "Keep a slight bend in your elbows throughout",
+          "Squeeze your chest at the center; do not let your shoulders roll forward",
+          "Control the weight on the way back; do not let the stack slam",
+          "Keep your torso upright and your core braced",
+          "Adjust pulley height to target flat, incline, or decline emphasis"
+        ],
+        "repRange": "10-15",
+        "equipment": ["Cable Machine"]
+      },
+      {
+        "id": "cable-crossover",
+        "name": "Cable Crossover",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Front Delts"],
+        "movementType": "isolation",
+        "modality": "hypertrophy",
+        "experienceLevel": "intermediate",
+        "tags": ["Isolation", "Cable", "Constant Tension"],
+        "description": "A standing cable chest exercise where high pulleys are brought down and together in front of the hips or lower chest.",
+        "setup": "Set both cable pulleys above shoulder height, grab the handles, and step forward with a slight forward lean and soft elbows.",
+        "instructions": "Pull the handles down and together across your body in a sweeping motion, squeeze your chest, then return with control to the start.",
+        "formCues": [
+          "Use a slight forward lean and a stable stagger stance",
+          "Keep a soft bend in your elbows; do not turn this into a press",
+          "Squeeze your chest hard at the bottom of the arc",
+          "Control the eccentric; do not let the cables yank your arms back",
+          "Keep your shoulders down and away from your ears"
+        ],
+        "repRange": "10-15",
+        "equipment": ["Cable Machine"]
+      },
+      {
+        "id": "chest-dip",
+        "name": "Chest Dip",
+        "category": "chest",
+        "primaryMuscles": ["Lower Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "hypertrophy",
+        "experienceLevel": "intermediate",
+        "tags": ["Compound", "Bodyweight", "Lower Chest"],
+        "description": "A compound bodyweight press performed on parallel bars with a forward lean to emphasize the chest.",
+        "setup": "Grip parallel bars, support yourself at arm's length, and lean your torso slightly forward with your legs behind you or bent.",
+        "instructions": "Lower your body by bending your elbows until you feel a stretch in your chest, then press back up to full arm extension.",
+        "formCues": [
+          "Lean forward to shift emphasis to the chest rather than the triceps",
+          "Lower with control; do not drop into the bottom position",
+          "Keep your shoulders down and avoid excessive shoulder shrug at the top",
+          "Do not flare your elbows straight out to the sides",
+          "Use an assisted dip machine or band if bodyweight is too difficult"
+        ],
+        "repRange": "6-12",
+        "equipment": ["Dip Station"]
+      },
+      {
+        "id": "pec-deck-fly",
+        "name": "Pec Deck Fly",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Front Delts"],
+        "movementType": "isolation",
+        "modality": "hypertrophy",
+        "experienceLevel": "beginner",
+        "tags": ["Isolation", "Machine", "Beginner Friendly"],
+        "description": "A machine-based chest fly that guides your arms through a fixed arc for consistent chest isolation.",
+        "setup": "Adjust the seat so the handles align with mid-chest height, sit with your back flat against the pad, and grip the handles or place your forearms on the pads.",
+        "instructions": "Bring the handles or pads together in front of your chest, squeeze, then return with control until you feel a stretch in your chest.",
+        "formCues": [
+          "Keep your back flat against the pad throughout",
+          "Do not let your shoulders roll forward at the finish",
+          "Use a controlled tempo; do not slam the weight stack",
+          "Stop when you feel a stretch; do not overextend your shoulders",
+          "Keep your feet planted and your core lightly braced"
+        ],
+        "repRange": "10-15",
+        "equipment": ["Pec Deck Machine"]
+      },
+      {
+        "id": "landmine-press",
+        "name": "Landmine Press",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts", "Core"],
+        "movementType": "push",
+        "modality": "hypertrophy",
+        "experienceLevel": "intermediate",
+        "tags": ["Compound", "Barbell", "Angled Press"],
+        "description": "A pressing exercise using a barbell anchored in a landmine setup, pressing the bar up and forward at an angle.",
+        "setup": "Anchor one end of a barbell in a landmine base or corner, load the free end, and stand or kneel facing the bar with both hands on the end of the bar.",
+        "instructions": "Press the bar up and forward until your arms are extended, then lower with control back toward your chest or upper chest.",
+        "formCues": [
+          "Brace your core to stay stable during the press",
+          "Press in a smooth arc; do not twist your torso excessively",
+          "Keep your wrists stacked over your elbows at the bottom",
+          "Control the bar on the way down",
+          "Use one arm at a time for a greater stability challenge"
+        ],
+        "repRange": "8-12",
+        "equipment": ["Barbell", "Landmine Attachment"]
+      },
+      {
+        "id": "floor-press",
+        "name": "Floor Press",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "strength",
+        "experienceLevel": "intermediate",
+        "tags": ["Compound", "Barbell", "Limited Range of Motion"],
+        "description": "A barbell bench press variation performed lying on the floor, limiting range of motion at the bottom to reduce shoulder stress.",
+        "setup": "Lie on your back with your knees bent and feet flat, position yourself under a barbell in a rack or have a partner hand you the bar, and grip slightly wider than shoulder-width.",
+        "instructions": "Lower the bar until your upper arms rest on the floor, pause briefly, then press the bar up until your arms are extended.",
+        "formCues": [
+          "Stop when your upper arms touch the floor; do not bounce",
+          "Keep your shoulder blades pulled back during the press",
+          "Drive through your feet and keep your glutes on the floor",
+          "Control the bar; the pause at the bottom removes momentum",
+          "Use a spotter or safety pins when lifting heavy"
+        ],
+        "repRange": "6-10",
+        "equipment": ["Barbell", "Squat Rack"]
+      },
+      {
+        "id": "dumbbell-pullover",
+        "name": "Dumbbell Pullover",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Lats", "Triceps", "Core"],
+        "movementType": "isolation",
+        "modality": "hypertrophy",
+        "experienceLevel": "intermediate",
+        "tags": ["Isolation", "Dumbbells", "Stretch Focus"],
+        "description": "A chest and lat exercise performed lying on a bench, lowering a dumbbell in an arc behind your head and pulling it back over your chest.",
+        "setup": "Lie flat on a bench with your feet planted, hold one dumbbell with both hands on the inside of the weight plate, and extend it above your chest.",
+        "instructions": "Lower the dumbbell in a slow arc behind your head until you feel a stretch in your chest and lats, then pull it back over your chest to the starting position.",
+        "formCues": [
+          "Keep a slight bend in your elbows throughout",
+          "Move only at the shoulders; do not arch your lower back excessively",
+          "Lower with control; do not drop the weight behind you",
+          "Keep your hips low on the bench for stability",
+          "Use a manageable weight; this is not a maximal press"
+        ],
+        "repRange": "10-12",
+        "equipment": ["Dumbbells", "Flat Bench"]
+      },
+      {
+        "id": "smith-machine-bench-press",
+        "name": "Smith Machine Bench Press",
+        "category": "chest",
+        "primaryMuscles": ["Chest"],
+        "secondaryMuscles": ["Triceps", "Front Delts"],
+        "movementType": "push",
+        "modality": "hypertrophy",
+        "experienceLevel": "beginner",
+        "tags": ["Compound", "Machine", "Guided Bar Path"],
+        "description": "A chest press performed on a Smith machine with a fixed bar path for added stability compared to a free barbell.",
+        "setup": "Set a flat bench under the Smith machine bar, lie back with your eyes under the bar, and grip slightly wider than shoulder-width.",
+        "instructions": "Unrack the bar by rotating your wrists, lower it under control to your chest, then press it back up until your arms are extended.",
+        "formCues": [
+          "Position the bench so the bar path lines up with your lower chest",
+          "Keep your shoulder blades pulled back and your feet planted",
+          "Do not bounce the bar off your chest",
+          "Lock the bar out fully before re-racking",
+          "Use a spotter mindset even on a Smith; re-rack with control"
+        ],
+        "repRange": "8-12",
+        "equipment": ["Smith Machine", "Flat Bench"]
       }
       ]
     },
